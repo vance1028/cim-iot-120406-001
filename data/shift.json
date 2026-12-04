@@ -1,0 +1,196 @@
+{
+  "observations": [
+    {
+      "device": "call",
+      "sequence": 1,
+      "referenceAt": 0,
+      "receivedAt": 1,
+      "boot": 1,
+      "tick": 65533,
+      "channel": "presence",
+      "values": [
+        101,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "device": "west",
+      "sequence": 1,
+      "referenceAt": 8,
+      "receivedAt": 9,
+      "boot": 1,
+      "tick": 65531,
+      "channel": "stop",
+      "values": [
+        1,
+        1,
+        270,
+        350
+      ]
+    },
+    {
+      "device": "west",
+      "sequence": 2,
+      "referenceAt": 19,
+      "receivedAt": 21,
+      "boot": 1,
+      "tick": 6,
+      "channel": "stop",
+      "values": [
+        1,
+        1,
+        395,
+        450
+      ]
+    },
+    {
+      "device": "east",
+      "sequence": 1,
+      "referenceAt": 25,
+      "receivedAt": 26,
+      "boot": 1,
+      "tick": 17,
+      "channel": "door",
+      "values": [
+        4,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "device": "west",
+      "sequence": 3,
+      "referenceAt": 39,
+      "receivedAt": 39,
+      "boot": 1,
+      "tick": 26,
+      "channel": "stop",
+      "values": [
+        4,
+        2,
+        310,
+        410
+      ]
+    },
+    {
+      "device": "call",
+      "sequence": 2,
+      "referenceAt": 46,
+      "receivedAt": 48,
+      "boot": 1,
+      "tick": 43,
+      "channel": "presence",
+      "values": [
+        101,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "device": "east",
+      "sequence": 2,
+      "referenceAt": 52,
+      "receivedAt": 54,
+      "boot": 1,
+      "tick": 44,
+      "channel": "door",
+      "values": [
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "device": "east",
+      "sequence": 3,
+      "referenceAt": 71,
+      "receivedAt": 71,
+      "boot": 1,
+      "tick": 63,
+      "channel": "door",
+      "values": [
+        7,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "device": "west",
+      "sequence": 3,
+      "referenceAt": 83,
+      "receivedAt": 84,
+      "boot": 2,
+      "tick": 24,
+      "channel": "stop",
+      "values": [
+        4,
+        2,
+        335,
+        450
+      ]
+    },
+    {
+      "device": "call",
+      "sequence": 3,
+      "referenceAt": 94,
+      "receivedAt": 94,
+      "boot": 1,
+      "tick": 91,
+      "channel": "presence",
+      "values": [
+        102,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "device": "west",
+      "sequence": 1,
+      "referenceAt": 8,
+      "receivedAt": 101,
+      "boot": 1,
+      "tick": 65531,
+      "channel": "stop",
+      "values": [
+        1,
+        1,
+        270,
+        350
+      ],
+      "relay": "standby"
+    }
+  ],
+  "requests": [
+    {
+      "id": "group-a",
+      "at": 0,
+      "from": "W1:front",
+      "to": "E7:rear",
+      "companions": 1,
+      "holdSeconds": 25
+    },
+    {
+      "id": "group-b",
+      "at": 32,
+      "from": "E7:rear",
+      "to": "W1:front",
+      "companions": 0,
+      "holdSeconds": 55
+    },
+    {
+      "id": "group-c",
+      "at": 94,
+      "from": "W1:front",
+      "to": "E7:rear",
+      "companions": 0,
+      "holdSeconds": 18
+    }
+  ]
+}

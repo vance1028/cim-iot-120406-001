@@ -1,0 +1,118 @@
+{
+  "devices": [
+    {
+      "id": "west",
+      "wire": "legacy",
+      "channel": "stop",
+      "idle": [
+        4,
+        2,
+        370,
+        450
+      ],
+      "fields": "开门见证为楼层、门侧（1 前，2 后）及载重下上界",
+      "writable": true,
+      "clockOffset": 65523,
+      "clockErrorSeconds": 2
+    },
+    {
+      "id": "east",
+      "wire": "modern",
+      "channel": "door",
+      "idle": [
+        4,
+        1,
+        0,
+        2
+      ],
+      "fields": "楼层、门侧、累计进组与出组",
+      "writable": true,
+      "clockOffset": 65528,
+      "clockErrorSeconds": 3
+    },
+    {
+      "id": "call",
+      "wire": "modern",
+      "channel": "presence",
+      "idle": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "fields": "呼叫器见证的房号代号、确认进出方向、陪同数和轮椅数",
+      "writable": false,
+      "clockOffset": 65533,
+      "clockErrorSeconds": 2
+    }
+  ],
+  "stops": [
+    [
+      "west",
+      "W1",
+      "front"
+    ],
+    [
+      "west",
+      "W4",
+      "rear"
+    ],
+    [
+      "east",
+      "E4",
+      "front"
+    ],
+    [
+      "east",
+      "E7",
+      "rear"
+    ]
+  ],
+  "links": [
+    [
+      "W4:rear",
+      "E4:front",
+      18,
+      29
+    ],
+    [
+      "W4:rear",
+      "W4:refuge",
+      6,
+      12
+    ]
+  ],
+  "waitingGroups": {
+    "corridor": 1,
+    "W4:refuge": 1
+  },
+  "verifiedAlternative": [
+    "W4:rear",
+    "W4:refuge"
+  ],
+  "liftCapacityKg": {
+    "west": 450,
+    "east": 630
+  },
+  "corridorDoorTravel": [
+    5,
+    9
+  ],
+  "reserve": {
+    "W4:refuge": {
+      "capacity": 1,
+      "open": [
+        37,
+        84
+      ]
+    }
+  },
+  "faults": [
+    {
+      "at": 48,
+      "device": "east",
+      "door": "front",
+      "through": 70
+    }
+  ]
+}
