@@ -98,6 +98,29 @@
     5,
     9
   ],
+  "groups": {
+    "101": {
+      "request": "group-a",
+      "grossKg": [
+        106,
+        142
+      ]
+    },
+    "102": {
+      "request": "group-c",
+      "grossKg": [
+        68,
+        102
+      ]
+    },
+    "103": {
+      "request": "group-b",
+      "grossKg": [
+        84,
+        117
+      ]
+    }
+  },
   "reserve": {
     "W4:refuge": {
       "capacity": 1,
