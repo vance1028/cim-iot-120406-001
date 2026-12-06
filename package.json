@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "serve": "node bin/serve.mjs",
     "device": "node bench/device.mjs",
     "test": "node --test"
   },
